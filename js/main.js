@@ -44,7 +44,7 @@
     "events": {
       "onhover": {
         "enable": true,
-        "mode": "grad",
+        "mode": "grab",
     
       },
       "onclick": {

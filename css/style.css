@@ -283,6 +283,10 @@ section {
 #home .card ul { list-style: disc; margin: 8px 0 0 18px; font-size: .94em; line-height: 1.55; }
 
 
+#particles-js { z-index: 0; }
+#home .hero-content { position: relative; z-index: 1; pointer-events: none; }
+#home .hero, #home .box, #home .card, #home h2 { pointer-events: auto; }
+
 /* RESPONSIVIDADE */
 @media (max-width: 768px) {
   #home .grid { grid-template-columns: 1fr; }
