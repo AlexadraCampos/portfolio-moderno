@@ -267,7 +267,29 @@ section {
   order: 3;
 }
 
+#home { height: auto; display: block; padding: 44px 20px; }
+#home .hero-content { max-width: 920px; margin: 0 auto; }
+#home .hero { background: linear-gradient(135deg, rgba(11,31,58,.94), rgba(0,119,204,.9)); border-radius: 16px; padding: 32px; }
+#home .hero h1 { color: #fff; }
+#home .hero p { color: #e8f4ff; line-height: 1.6; }
+#home .hero .cargo { color: #00ffd5; font-size: 1.3em; font-weight: 600; }
+#home h2 { color: #0077cc; text-align: left; margin: 28px 0 14px; font-size: 1.3em; }
+#home .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; text-align: left; }
+#home .box { background: #f4f8fc; border: 1px solid #dbe8f5; border-radius: 10px; padding: 16px; }
+#home .box h3 { color: #0077cc; font-size: .95em; margin-bottom: 10px; }
+#home .box span { display: inline-block; background: #0b1f3a; color: #00ffd5; border-radius: 6px; padding: 3px 10px; margin: 0 6px 6px 0; font-size: .85em; }
+#home .card { background: #fff; border: 1px solid #ddd; border-left: 4px solid #0077cc; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; text-align: left; }
+#home .card small { color: #777; }
+#home .card ul { list-style: disc; margin: 8px 0 0 18px; font-size: .94em; line-height: 1.55; }
+
+
 /* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  #home .grid { grid-template-columns: 1fr; }
+  #home .hero { padding: 22px 16px; }
+  #home .hero h1 { font-size: 2.2em; }
+}
+
 @media (max-width: 768px) {
   .projetos {
     padding: 40px 8%;
